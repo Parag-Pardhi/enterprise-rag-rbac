@@ -63,4 +63,4 @@ def add_document(payload: DocumentRequest, user=Depends(require_roles("admin", "
 def query(payload: QueryRequest, user=Depends(current_user)):
     hits = retrieve(payload.query, user["role"], payload.top_k)
     log_event("query", user["username"], user["role"], returned=[h["id"] for h in hits if h["score"] > 0])
-    return {**grounded_answer(hits), "retrieved": hits}
+    return {**grounded_answer(hits), "retrieved": [h for h in hits if h["score"] > 0]}
