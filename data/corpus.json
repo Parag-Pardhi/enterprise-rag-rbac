@@ -1,0 +1,62 @@
+[
+  {
+    "id": "d1",
+    "title": "Engineering Runbook",
+    "classification": "INTERNAL",
+    "text": "FastAPI services use health checks, structured logs, automated tests, and containerized deployment on every release."
+  },
+  {
+    "id": "d2",
+    "title": "Company Handbook",
+    "classification": "INTERNAL",
+    "text": "Employees must follow the security, privacy and acceptable-use policies and complete annual compliance training."
+  },
+  {
+    "id": "d3",
+    "title": "Leave Policy",
+    "classification": "INTERNAL",
+    "text": "Full-time employees receive 24 days of paid leave per year; leave requests are approved by the direct manager."
+  },
+  {
+    "id": "d4",
+    "title": "Remote Work Guidelines",
+    "classification": "INTERNAL",
+    "text": "Remote staff must use the corporate VPN, lock their screens, and attend the weekly team standup."
+  },
+  {
+    "id": "d5",
+    "title": "Finance Policy",
+    "classification": "CONFIDENTIAL",
+    "text": "Budget approvals above 5000 require manager review and a documented purchase justification from the cost owner."
+  },
+  {
+    "id": "d6",
+    "title": "Vendor Contracts Summary",
+    "classification": "CONFIDENTIAL",
+    "text": "The cloud hosting contract renews in March with a negotiated discount and a ninety day termination notice."
+  },
+  {
+    "id": "d7",
+    "title": "Quarterly Revenue Forecast",
+    "classification": "CONFIDENTIAL",
+    "text": "Q3 revenue is forecast to grow eight percent driven by enterprise subscriptions and renewals."
+  },
+  {
+    "id": "d8",
+    "title": "Incident Response Plan",
+    "classification": "CONFIDENTIAL",
+    "text": "Security incidents are triaged by severity; the on-call engineer notifies the security lead within thirty minutes."
+  },
+  {
+    "id": "d9",
+    "title": "Executive Compensation Bands",
+    "classification": "RESTRICTED",
+    "text": "Executive salary bands and bonus targets are reviewed by the board compensation committee each January."
+  },
+  {
+    "id": "d10",
+    "title": "Acquisition Target Shortlist",
+    "classification": "RESTRICTED",
+    "text": "The corporate development team shortlisted two analytics startups for a potential acquisition next fiscal year."
+  }
+]

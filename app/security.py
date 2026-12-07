@@ -1,4 +1,5 @@
 import os
+import warnings
 from datetime import datetime, timedelta, timezone
 
 from fastapi import Depends, HTTPException, status
@@ -7,6 +8,8 @@ from jose import JWTError, jwt
 from passlib.context import CryptContext
 
 SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-change-me")
+if SECRET_KEY == "dev-only-change-me":
+    warnings.warn("SECRET_KEY is the insecure development default; set SECRET_KEY before deploying.", stacklevel=1)
 ALGORITHM = os.getenv("JWT_ALGORITHM", "HS256")
 ACCESS_TOKEN_EXPIRE_MINUTES = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "60"))
 

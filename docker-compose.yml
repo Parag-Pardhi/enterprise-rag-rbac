@@ -3,4 +3,6 @@ services:
     build: .
     ports:
       - "8000:8000"
+    environment:
+      SECRET_KEY: ${SECRET_KEY:?set SECRET_KEY in your shell or a .env file}
     restart: unless-stopped
