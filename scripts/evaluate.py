@@ -43,3 +43,5 @@ for query, role in PROBES:
 
 print(f"recall@3: {hits}/{len(CASES)} = {hits / len(CASES):.0%}")
 print(f"leaked documents: {leaks} of {total_returned} returned")
+if leaks or hits < len(CASES):
+    sys.exit(1)
